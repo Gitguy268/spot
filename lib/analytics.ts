@@ -8,7 +8,7 @@ type AnalyticsEvent = {
 
 const HERO_VIEW_SESSION_KEY = "hero_view_tracked";
 
-function trackEvent(event: string, properties?: Record<string, string | number | boolean>) {
+export function trackEvent(event: string, properties?: Record<string, string | number | boolean>) {
   const eventData: AnalyticsEvent = {
     event,
     properties,
